@@ -1,25 +1,63 @@
-#######
-### Prerequisites
-- JDK 1.8 or later
-- Maven 3 or later
-- MySQL 5.6 or later
+# Hi, I'm Vishwakanth 👋
 
-### Technologies 
-- Spring MVC
-- Spring Security
-- Spring Data JPA
-- Maven
-- JSP
-- MySQL
-### Database
-Here,we used Mysql DB 
-MSQL DB Installation Steps for Linux ubuntu 14.04:
-- $ sudo apt-get update
-- $ sudo apt-get install mysql-server
+### DevOps Engineer | Jenkins | Kubernetes | GCP | CI/CD Automation
 
-Then look for the file :
-- /src/main/resources/accountsdb
-- accountsdb.sql file is a mysql dump file.we have to import this dump to mysql db server
-- > mysql -u <user_name> -p accounts < accountsdb.sql
+I am a DevOps Engineer focused on CI/CD automation, cloud infrastructure, containerization, and reliable software delivery.
 
+I enjoy building automation solutions, improving deployment workflows, and learning cloud-native technologies through practical implementations.
 
+## 👨‍💻 Professional Focus
+
+- CI/CD pipeline development and automation using Jenkins
+- Jenkins pipeline libraries and reusable automation patterns
+- Docker containerization and Kubernetes orchestration
+- Google Cloud Platform, GKE and Anthos
+- Artifact publishing using Google Artifact Registry (GAR) and Google Cloud Storage (GCS)
+- Bitbucket integration and source-control workflows
+- SonarCloud integration and code quality automation
+- Python and shell scripting for DevOps automation
+
+## 🛠️ Technology Stack
+
+| Category | Technologies |
+|---|---|
+| CI/CD | Jenkins, GitHub Actions |
+| Containers | Docker |
+| Orchestration | Kubernetes, GKE, Anthos |
+| Cloud | Google Cloud Platform |
+| Artifact Management | GAR, GCS |
+| Source Control | Git, Bitbucket, GitHub |
+| Code Quality | SonarCloud |
+| Automation | Python, Bash |
+| Infrastructure as Code | Terraform |
+| Monitoring | Prometheus, Grafana |
+
+## 🚀 Featured Projects
+
+My portfolio focuses on practical, independently developed DevOps demonstrations:
+
+- Jenkins CI/CD automation
+- Docker and Kubernetes deployment labs
+- GCP and GKE deployment automation
+- Python-based DevOps utilities
+- Terraform infrastructure examples
+- Monitoring and observability labs
+
+Project repositories will include implementation details, architecture diagrams, execution instructions, and validation evidence.
+
+## 📚 Currently Learning
+
+- Advanced Kubernetes and GKE
+- Terraform and Infrastructure as Code
+- GitOps and platform engineering
+- Cloud-native automation
+- Observability and reliability engineering
+
+## 📫 Connect With Me
+
+- GitHub: https://github.com/Host1444
+- LinkedIn: https://www.linkedin.com/in/vishwakanth-k-74a383245/
+
+---
+
+*All public repositories contain independent demonstrations and sanitized learning projects. No confidential employer code or infrastructure information is published here.*
