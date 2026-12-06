@@ -21,7 +21,7 @@ I enjoy building automation solutions, improving deployment workflows, and learn
 
 | Category | Technologies |
 |---|---|
-| CI/CD | Jenkins, GitHub Actions |
+| CI/CD | Jenkins|
 | Containers | Docker |
 | Orchestration | Kubernetes, GKE, Anthos |
 | Cloud | Google Cloud Platform |
