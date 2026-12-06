@@ -53,6 +53,14 @@ Project repositories will include implementation details, architecture diagrams,
 - Cloud-native automation
 - Observability and reliability engineering
 
+- ## 🤖 AI & Emerging Technologies
+
+- Exploring Generative AI and AI-assisted DevOps automation
+- Learning how LLMs can improve CI/CD workflows
+- Exploring AI-powered incident analysis and troubleshooting
+- Building knowledge in Python, LLM applications, and AI agents
+- Interested in AIOps, MLOps, and LLMOps
+
 ## 📫 Connect With Me
 
 - GitHub: https://github.com/Host1444
